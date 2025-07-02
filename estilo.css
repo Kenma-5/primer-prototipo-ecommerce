@@ -1,0 +1,248 @@
+body {
+    background-color: #e3c5f7;
+    color: #1F0012;
+    font-family: sans serif;
+    font-size: 1.6em;
+    text-align: center;
+    margin: 1%;
+    padding: 1%;
+    line-height: 1.5;
+}
+
+.header {
+    background-color: #e3c5f7;
+    border: 0.9375em;
+    color: #6909E0;
+    font-size: 4em;
+    font-family: sans serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+	padding: 1,25 0;
+    text-align: center;
+    box-shadow: 0 0.125em 0.25em rgba(0, 0, 0, 0.1);
+}
+
+.logo h1 {
+    margin: 0;
+    font-size: 0;
+}
+.logo img {
+    max-width: 50%; 
+    height: auto;
+    border: none; 
+      }
+
+.nav-list {
+    list-style: none;
+    margin: 0.30em;
+    padding: 0;
+	text-align: center;
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+}
+
+.nav-item {
+    margin: 0;
+    font-size: 0;
+    font-family: sans serif;
+}
+
+.nav-link {
+    color: #000000;
+    text-decoration: none;
+    font-weight: 400;
+	padding: 10px; /*FIJARSE: si lo cambio, se borran las secciones*/
+    font-size: 20px; /*lo mismo con este*/
+	
+}
+
+.nav-link:hover {
+    color: #4a148c;
+}
+.main-content {
+    padding: 2em;
+    max-width: 100%;
+    margin: 0 auto;
+	text-align: justify;
+	text-align: center; 
+    width: 80%; 
+    margin: 0 auto; 
+	}
+	
+img {
+      border: 0.0625em groove black;
+    }
+	
+.instagram-link {
+  font-size: 90%;
+  padding: 2%;
+  background-color: #5c64a7;
+  color: white;
+  border: 50%;
+  transition: background-color 0.3s ease;
+}
+
+.instagram-link:hover {
+    background-color: #c82e4a;
+}
+
+.section h2 {
+    color: #1F0012;
+    text-align: center;
+    font-size: 120%;
+    font-family: sans serif;
+    margin-bottom: 1,25em;
+    text-align: center;
+}
+
+.section h3 {
+    color: #1F0012;
+    text-align: center;
+    font-size: 80%;
+    font-family: sans serif;
+    width: 30;
+    margin: 1em 0;
+    padding: 0;     
+}
+
+.section p {
+    font-family: sans serif;
+    font-size: 69%;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(5%, 1fr));    
+	gap: 1em;
+}
+
+.product-card {
+    background-color: white;
+    padding: 0.400em;
+    border-radius: 0;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-image {
+    width: 100%;
+    height: 50%; /
+    object-fit: cover; / 
+    border-radius: 70%;
+    margin-bottom: 1,20em;
+}
+
+.product-title {
+    font-size: 50%;
+    margin-bottom: 1,25em;
+    color: #333;
+}
+
+.product-description {
+    color: #003350;
+    margin-bottom: 1,25em;
+	font-size: 50%;
+}
+
+.product-price {
+    font-size: 50%;
+    font-weight: bold;
+    color: #433a49;
+    margin-bottom: 1,25em;
+}
+
+.add-to-cart-button {
+    background-color: #5c64a7;
+    color: white;
+    padding: 0,100em;
+    border: none;
+    border-radius: 0%;
+    cursor: pointer;
+    font-size: 60%;
+    transition: background-color 0.3s ease;
+}
+
+.add-to-cart-button:hover {
+    background-color: #433a49;
+}
+
+.member-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20%, 1fr)); 
+    gap: 1em;
+}
+
+.member-card {
+    background-color: white;
+    padding: 5%;
+    box-shadow: 0 0.125em 0.25em rgba(0, 0, 0, 0.1);
+    text-align: center;
+	align-items: center;
+}
+
+.member-image {
+    width: 100%;
+    height: 10em;
+    object-fit: cover;
+    margin-bottom: 1,10em;
+}
+
+.member-name {
+    font-size: 1em;
+    margin-bottom: 1,10em;
+    color: #433a49;
+}
+
+.member-bio {
+    color: #626262;
+	font-size: 1em;
+	margin-bottom: 1,10em;
+}
+
+.contacto-info {
+ background-color: black;
+ padding: 5%;
+ border-radius: 0,5em;
+ box-shadow: 0 0.25em 0.5em rgba(0, 0, 0, 0.1);
+ margin-top: 1,25em;
+}
+
+.footer {
+ background-color: #e3c5f7;
+ text-align: left;
+ font-size: 45%;
+ font-family: sans serif;
+ padding: 0,100em;
+ margin: 0.3125em;
+ font-weight: bold;
+ color: #433a49;
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-item {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .member-grid {
+        grid-template-columns: 1fr;
+    }
